@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+free.txt
+GeoLite2-City.mmdb
